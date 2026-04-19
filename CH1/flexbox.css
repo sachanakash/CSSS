@@ -1,0 +1,50 @@
+/** Parent Flex Properties */
+.container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+
+    height: 50vh;      
+    background-color: rgb(36, 201, 216);
+    padding: 20px;
+
+}
+
+.box{
+
+    width: 100px;
+    height: 100px;
+    background-color: rgb(111, 115, 226);
+    text-align: center;
+    line-height: 80px;
+    color: rgb(228, 237, 237);
+    font-weight: bold;
+}
+
+/* Child Flex Properties */
+.c {
+    display: flex;
+    gap: 10px;
+    background: #a98282;
+    padding: 20px;
+}
+/* Child Flex Properties strat from here */
+.box1 {
+    flex-grow: 1;      /* grows normally */
+    flex-shrink: 1;    /* shrinks normally */
+    flex-basis: x; /* width */
+}
+
+.box2 {
+    flex-grow: 2;      /* grows double */
+    flex-shrink: 1;    
+    flex-basis: 150px;
+}
+
+.box3 {
+    flex-grow: 1;
+    flex-shrink: 3;    /* shrinks more */
+    flex-basis: 150px;
+}
+    

@@ -1,0 +1,44 @@
+ <!--  CSS Animations
+✅ Explanation
+
+Used to animate elements without JavaScript.
+
+🔹 Components:
+@keyframes → Define animation steps
+animation-name
+animation-duration
+optional: animation-delay, iteration-count, direction-->
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+.box {
+  width: 100px;
+  height: 100px;
+  background: orange;
+
+  /* Animation properties */
+  animation-name: moveBox;        /* connect to keyframes */
+  animation-duration: 3s;         /* time taken */
+  animation-delay: 1s;            /* start after delay */
+  animation-iteration-count: infinite; /* repeat forever */
+  animation-direction:alternate; /* go forward & backward */
+}
+
+/* Define animation steps */
+@keyframes moveBox {
+  0%   { transform: translateX(0); background: orange; }
+  50%  { transform: translateX(150px); background: red; }
+  100% { transform: translateX(300px); background: purple; }
+}
+</style>
+</head>
+<body>
+
+<h2>CSS Animation Example</h2>
+
+<div class="box"></div>
+
+</body>
+</html>
